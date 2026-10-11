@@ -1,0 +1,1 @@
+Despite how you see the versioning, i am pretty sure there's nothing more to do than just to validate the translation. After translation has been verified by human translator(s) it will be bumped as the final version.
